@@ -20,7 +20,7 @@
     "babel-plugin-transform-vue-jsx": "^3.7.0",
     "coffeescript": "^2.3.2",
     "jade": "^1.11.0",
-    "jest": "29.x",
+    "jest": "30.x",
     "jest-environment-jsdom": "30.x",
     "pug": "^3.0.1",
     "sass": "^1.23.7",
